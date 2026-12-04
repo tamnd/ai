@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-20",
-  "rows": 22508,
-  "items": 22318,
-  "new": 0,
+  "date": "2026-12-04",
+  "rows": 22514,
+  "items": 22325,
+  "new": 7,
   "updated": 0,
   "unchanged": 22318,
   "by_outcome": {
     "card": 3892,
-    "pending": 18426
+    "pending": 18433
   },
   "by_kind": {
     "hardware": 183,
     "model": 3709,
-    "policy": 411,
+    "policy": 418,
     "result": 7123,
     "work": 10892
   },
@@ -20,7 +20,7 @@
     "arxiv": 10892,
     "epoch-ai": 3892,
     "epoch-benchmarks": 5546,
-    "eur-lex": 236,
+    "eur-lex": 243,
     "federal-register": 175,
     "lmarena": 1577
   },
