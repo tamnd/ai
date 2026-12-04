@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-20",
-  "rows": 22508,
-  "items": 22318,
-  "new": 0,
-  "updated": 0,
-  "unchanged": 22318,
+  "date": "2026-12-04",
+  "rows": 19866,
+  "items": 30469,
+  "new": 8151,
+  "updated": 49,
+  "unchanged": 22269,
   "by_outcome": {
     "card": 3892,
-    "pending": 18426
+    "pending": 26577
   },
   "by_kind": {
     "hardware": 183,
     "model": 3709,
     "policy": 411,
     "result": 7123,
-    "work": 10892
+    "work": 19043
   },
   "by_source": {
-    "arxiv": 10892,
+    "arxiv": 19043,
     "epoch-ai": 3892,
     "epoch-benchmarks": 5546,
     "eur-lex": 236,
     "federal-register": 175,
     "lmarena": 1577
   },
-  "conflicts": 62,
+  "conflicts": 64,
   "sample": [
     {
       "key": "name=model=commandr",
@@ -397,6 +397,18 @@
       "a": "u:federal_register:2022-08319",
       "b": "u:federal_register:2024-30263",
       "why": "both are rows of the register"
+    },
+    {
+      "key": "name=work=eqbotmodelagnosticcanonicalizationforequivariantroboticmanipulation",
+      "a": "arxiv:2511.15194",
+      "b": "arxiv:2611.40348",
+      "why": "the arxiv ids differ: 2511.15194 and 2611.40348"
+    },
+    {
+      "key": "name=work=gaussianmixturemodelsonse2amethodforsparsifyingpositionorientationdata",
+      "a": "arxiv:2612.04094",
+      "b": "arxiv:2612.05485",
+      "why": "the arxiv ids differ: 2612.04094 and 2612.05485"
     }
   ]
 }
