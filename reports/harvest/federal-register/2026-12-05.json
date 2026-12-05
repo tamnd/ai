@@ -1,0 +1,22 @@
+{
+  "source": "federal-register",
+  "date": "2026-12-05",
+  "adapter": "aik/0.1.64 harvest/federal-register",
+  "licence": "public domain (a work of the US federal government)",
+  "licence_class": "A",
+  "partial": false,
+  "snapshots": [
+    "b3:dc9ebbc557b04259eed6f07ab7123a9291b9d1e8c537a7de20e4f2483c40b259",
+    "b3:5fb238c544f17982b46b363a4717b6ce7e8feed2b002848d849153584a0cc837"
+  ],
+  "requests": 3,
+  "rows": 175,
+  "new": 0,
+  "changed": 0,
+  "removed": 0,
+  "unchanged": 175,
+  "skipped": 1193,
+  "notes": [
+    "1193 skipped: documents that mention artificial intelligence in their text but not in their title"
+  ]
+}
