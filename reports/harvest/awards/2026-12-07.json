@@ -1,0 +1,21 @@
+{
+  "source": "awards",
+  "date": "2026-12-07",
+  "adapter": "aik/0.1.62 harvest/awards",
+  "licence": "CC0-1.0",
+  "licence_class": "A",
+  "partial": false,
+  "snapshots": [
+    "b3:3450e8a8c7904a71068aea1941b76462a0be74c63f6fb93cae8bc7429673c643"
+  ],
+  "requests": 2,
+  "rows": 562,
+  "new": 562,
+  "changed": 0,
+  "removed": 0,
+  "unchanged": 0,
+  "skipped": 9,
+  "notes": [
+    "9 recipients with no English label or not a person or a work"
+  ]
+}
