@@ -1,0 +1,18 @@
+{
+  "source": "aiid",
+  "date": "2026-12-07",
+  "adapter": "aik/0.1.62 harvest/aiid",
+  "licence": "CC-BY-SA-4.0",
+  "licence_class": "B",
+  "partial": false,
+  "snapshots": [
+    "b3:17959d0d5e98bb47a2ad19c292c44a66f32f59e8e2a9778576ae71e9ef9cde1f",
+    "b3:2bd6a684e9f06e2f80c70f997ae3442b7c88042e5101b6539ecf9605d05e5a7f"
+  ],
+  "requests": 4,
+  "rows": 1846,
+  "new": 1846,
+  "changed": 0,
+  "removed": 0,
+  "unchanged": 0
+}
