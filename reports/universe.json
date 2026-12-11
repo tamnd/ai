@@ -1,31 +1,37 @@
 {
-  "date": "2026-11-20",
-  "rows": 22508,
-  "items": 22318,
-  "new": 0,
-  "updated": 0,
-  "unchanged": 22318,
+  "date": "2026-12-11",
+  "rows": 19804,
+  "items": 30501,
+  "new": 8183,
+  "updated": 40,
+  "unchanged": 22278,
   "by_outcome": {
     "card": 3892,
-    "pending": 18426
+    "pending": 26609
   },
   "by_kind": {
     "hardware": 183,
     "model": 3709,
     "policy": 411,
     "result": 7123,
-    "work": 10892
+    "work": 19075
   },
   "by_source": {
-    "arxiv": 10892,
+    "arxiv": 19075,
     "epoch-ai": 3892,
     "epoch-benchmarks": 5546,
     "eur-lex": 236,
     "federal-register": 175,
     "lmarena": 1577
   },
-  "conflicts": 62,
+  "conflicts": 63,
   "sample": [
+    {
+      "key": "doi=10.59275/j.melba.2026-bg6b",
+      "a": "arxiv:2308.12188",
+      "b": "arxiv:2609.09424",
+      "why": "the arxiv ids differ: 2308.12188 and 2609.09424"
+    },
     {
       "key": "name=model=commandr",
       "a": "u:epoch:Command R",
