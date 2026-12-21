@@ -1,0 +1,23 @@
+{
+  "source": "eur-lex",
+  "date": "2026-12-21",
+  "adapter": "aik/0.1.64 harvest/eur-lex",
+  "licence": "the reuse policy of the Commission (Decision 2011/833/EU), with acknowledgement; only the Official Journal text is authentic",
+  "licence_class": "C",
+  "partial": false,
+  "snapshots": [
+    "b3:c23f6c9fdc4d6ff98e3fa37de048059ded8ec62ce744b579fb97cd9200a2c5c5"
+  ],
+  "requests": 2,
+  "rows": 249,
+  "new": 13,
+  "changed": 1,
+  "removed": 0,
+  "unchanged": 235,
+  "skipped": 58,
+  "notes": [
+    "15 skipped: announcements of the Official Journal",
+    "23 skipped: corrigenda, which correct the text of an act",
+    "20 skipped: works of the case law, the national measures, the parliamentary questions and the notices of the Official Journal (CELEX sectors 6 to 9, C and E)"
+  ]
+}
