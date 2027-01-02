@@ -1,0 +1,33 @@
+{
+  "source": "arxiv",
+  "date": "2027-01-02",
+  "adapter": "aik/0.1.64 harvest/arxiv",
+  "licence": "CC0-1.0",
+  "licence_class": "A",
+  "partial": false,
+  "snapshots": [
+    "b3:b86ebfd345a15ffd1f84e9fbfad0883d2f6e74ea8b482e2a449291c4e234b271",
+    "b3:6e2f2a95f39e7e3d3702bd47006296a41de283d83db7967b3413f66282d86191",
+    "b3:30577b43a7df7d9270de9f3a46f3ec232f0005f3afed20024afabb923a2e3138",
+    "b3:5210e85b26b6f8f7d7b033745beb087db2f9a1b0d686b2dcf1b6bd2d26b4f668",
+    "b3:17744bbddfe01391cdf62ed1c7b1f6bc8bdf84ec0594747021c6df3dee20e509",
+    "b3:3a44d0a0cce5fb5b2baeeebf0f27a53ce1b2e63a0b64f4183e6c97d947fa0670",
+    "b3:af1ede5a037c84a162bcab8506359d405c4bec2b73e6b461c6ba29b19f78d53b",
+    "b3:a031071a21976ff60e669e4f88aac78c4ad421bcf8b5dbc8598caed581496c63",
+    "b3:09da4a8cfb4904da9760d38b0bfc35e821b6cee9fca8f60f74d3fa984dcc3248",
+    "b3:4feb89da6f262588b5991af3aec45a071a61f46b7edcddf1cabefae359163c68",
+    "b3:43bb0bbf579c88aa03b2475f49f2e8aff94dcdd2809ff87365c7de5c5a30c6c3",
+    "b3:c80de2f2582d22f67cff9873643dc0016345b3daf364a9702682d79321b9068b",
+    "b3:90f53ce50d57228e8518773e5981eba93b3a66b2b0f8f144b4bbd9645e00d7e0",
+    "b3:e718bfa616c64f3b07605d40f20ee7253c0e724bd2636f8da642a45a92ad53bd",
+    "b3:23b63d4af5e29fc668b2e9cb9b8dbde5e563a42bdc7593a592c92c42b9b0a19d",
+    "b3:a932f3916cabe934270982f8b69ce8868694ac29764593275fc5f2eca32d9296",
+    "b3:f3b446b28a7107fff166b34d774d4e5fbe7153f21f3513e65a176548ac5da28d"
+  ],
+  "requests": 18,
+  "rows": 5907,
+  "new": 5824,
+  "changed": 83,
+  "removed": 7553,
+  "unchanged": 0
+}
